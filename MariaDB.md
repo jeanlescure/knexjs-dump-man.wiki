@@ -18,8 +18,12 @@ The data dumped by `knexdm` will include all foreign key references by default, 
 
 To turn foreign key checks globally run the following command:
 
-`$ mysql -e "SET GLOBAL FOREIGN_KEY_CHECKS = 0;"`
+```
+$ mysql -e "SET GLOBAL FOREIGN_KEY_CHECKS = 0;"
+```
 
 And be sure to run the following command to turn the foreign key checks back on, **after** you run `knexdm --load`:
 
-`$ mysql -e "SET GLOBAL FOREIGN_KEY_CHECKS = 1;"`
+```
+$ mysql -e "SET GLOBAL FOREIGN_KEY_CHECKS = 1;"
+```
