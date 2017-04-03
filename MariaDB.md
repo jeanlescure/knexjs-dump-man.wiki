@@ -27,3 +27,12 @@ And be sure to run the following command to turn the foreign key checks back on,
 ```
 $ mysql -e "SET GLOBAL FOREIGN_KEY_CHECKS = 1;"
 ```
+
+If you adhere to the previously detailed steps you will avoid this error:
+
+```
+Error: ER_NO_REFERENCED_ROW_2: Cannot add or update a child row: a foreign key constraint fails
+code: 'ER_NO_REFERENCED_ROW_2'
+errno: 1452
+sqlState: '23000'
+```
