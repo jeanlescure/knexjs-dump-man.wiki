@@ -16,7 +16,7 @@ _where `DATABASE_NAME`is the name of your database_
 
 The data dumped by `knexdm` will include all foreign key references by default, so there's no real danger in turning off the check while you load the data.
 
-To turn foreign key checks globally run the following command:
+To turn off foreign key checks globally run the following command:
 
 ```
 $ mysql -e "SET GLOBAL FOREIGN_KEY_CHECKS = 0;"
