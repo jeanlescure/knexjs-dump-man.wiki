@@ -9,7 +9,7 @@ What you _can_ find here are some notes gathered from day-to-day usage. Pitfalls
 For your convenience, the notes are divided according to DBs they belong to:
 
 - MySQL
-- [MariaDB](#)
+- [MariaDB](https://github.com/jeanlescure/knexjs-dump-man/wiki/MariaDB)
 - PostgreSQL
 - Sqlite3
 - Oracle
