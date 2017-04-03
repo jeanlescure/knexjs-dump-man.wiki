@@ -6,7 +6,9 @@ Before running `knexdm --load` on a dump file, be sure of the following:
 
 The easiest way to do this is by running the following command:
 
-`$ mysql -N -s -e 'show tables' DATABASE_NAME | while read table; do mysql -e "SET FOREIGN_KEY_CHECKS = 0; TRUNCATE TABLE $table; SET FOREIGN_KEY_CHECKS = 1;" DATABASE_NAME; done`
+```
+$ mysql -N -s -e 'show tables' DATABASE_NAME | while read table; do mysql -e "SET FOREIGN_KEY_CHECKS = 0; TRUNCATE TABLE $table; SET FOREIGN_KEY_CHECKS = 1;" DATABASE_NAME; done
+```
 
 _where `DATABASE_NAME`is the name of your database_
 
